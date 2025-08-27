@@ -1,0 +1,44 @@
+1. Pra que foi criado o Git?
+R: Foi criado para o kernel do Linux.
+
+2. O Git é rápido?
+R: Sim, é conhecido pela velocidade.
+
+3. O que é um commit?
+R: É um "salvamento" das alterações.
+
+4. Para que serve o git status?
+R: Mostra quais arquivos foram modificados.
+
+5. O que o git push faz?
+R: Envia suas alterações para o servidor.
+
+6. Git e GitHub são a mesma coisa?
+R: Não. Git é a ferramenta, GitHub é a plataforma online.
+
+7. É possível trabalhar sem internet com o Git?
+R: Sim, por ser um sistema distribuído.
+
+8. O que é um conflito no Git?
+R: Quando duas pessoas editam a mesma parte do código.
+
+9. O Git é difícil para iniciantes?
+R: Sim, tem uma curva de aprendizado.
+
+10. O que é um repositório?
+R: É uma pasta onde o Git guarda o projeto e seu histórico.
+
+11. Qual comando baixa alterações do servidor?
+R: git pull ou git fetch.
+
+12. O que o git clone faz?
+R: Faz uma cópia de um repositório.
+
+13. O que o SVN tem de diferente do Git?
+R: SVN depende de um servidor central.
+
+14. Para que serve o git add?
+R: Para preparar arquivos para um commit.
+
+15. O que é uma branch?
+R: É uma linha do tempo separada para fazer mudanças.
